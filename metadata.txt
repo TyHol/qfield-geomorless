@@ -3,5 +3,5 @@ name=geomorless
 description=Add point, polygons lines and non geometric features with on click
 author=tyhol
 icon=geom-less.svg
-version=0.2
+version=0.2.1
 homepage=https://github.com/TyHol/qfield-geomorless

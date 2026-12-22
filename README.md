@@ -25,8 +25,15 @@ A [QField](https://qfield.org) plugin for quickly browsing or adding features to
 ## Installation
 
 
-Scan to download zip:
-<img width="360" height="356" alt="image" src="https://github.com/user-attachments/assets/55c769a9-3887-4e58-9304-726388955d2c" />
+In QField: **Settings → Plugins → Install plugin from URL**, paste the link below, or tap the QR icon in the box and scan this code:
+
+<img width="200" height="200" alt="Install QR code" src="install_qr.png" />
+
+```
+https://github.com/TyHol/qfield-geomorless/releases/latest/download/qfield-geomorless.zip
+```
+
+If you installed v0.2, QField keeps that copy as a separate plugin (folder `geomorlessv0.2`): uninstall it once.
 
 https://github.com/user-attachments/assets/a450b0f1-35e4-43ad-8f5d-91a6794628cd
 
